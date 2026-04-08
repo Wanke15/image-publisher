@@ -1,0 +1,12 @@
+# 配置文件（包含敏感信息，不提交）
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# Claude 本地设置
+.claude/
+
+# 测试文件
+test.html
